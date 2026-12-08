@@ -1,0 +1,30 @@
+name: 노션 동기화
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 노션에서 가져오기
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+        run: node scripts/sync-notion.mjs
+      - name: 바뀐 내용 저장
+        run: |
+          git config user.name "notion-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A .
+          git diff --cached --quiet || git commit -m "노션 동기화"
+          git push
