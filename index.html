@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEONGHAN 활동 아카이브</title>
+<style>
+  :root { --bg:#fbfaf8; --card:#fff; --line:#ebe7e1; --ink:#2b2724; --sub:#8a837b; --accent:#9fb6d8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+  header { max-width:1100px; margin:0 auto; padding:32px 20px 8px; }
+  h1 { margin:0; font-size:22px; letter-spacing:.08em; }
+  .updated { color:var(--sub); font-size:12px; margin-top:6px; }
+  .bar { max-width:1100px; margin:0 auto; padding:12px 20px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  .nav { display:flex; align-items:center; gap:10px; }
+  .nav button { border:1px solid var(--line); background:var(--card); border-radius:999px; width:34px; height:34px; cursor:pointer; font-size:16px; }
+  .nav .month { font-weight:600; min-width:110px; text-align:center; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; }
+  .tabs button { border:1px solid var(--line); background:var(--card); border-radius:999px; padding:6px 12px; font-size:13px; cursor:pointer; color:var(--ink); }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:0 20px 48px; }
+  .grid { display:grid; grid-template-columns:repeat(7,1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); background:var(--card); }
+  .dow { padding:8px; font-size:12px; color:var(--sub); text-align:center; border-right:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--bg); }
+  .day { min-height:120px; padding:6px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .day.out { background:#f6f4f1; }
+  .day .n { font-size:12px; color:var(--sub); margin-bottom:4px; }
+  .day.today .n { color:var(--ink); font-weight:700; }
+  .ev { display:flex; gap:6px; align-items:center; width:100%; text-align:left; border:0; background:#f3f1ee; border-radius:6px; padding:4px; margin-bottom:4px; cursor:pointer; font-size:11.5px; color:var(--ink); }
+  .ev img { width:28px; height:28px; object-fit:cover; border-radius:4px; flex:none; }
+  .ev span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .list { display:none; }
+  .empty { color:var(--sub); padding:40px 0; text-align:center; }
+  dialog { border:0; border-radius:14px; padding:0; max-width:520px; width:92vw; }
+  dialog::backdrop { background:rgba(30,25,20,.45); }
+  .modal img { width:100%; display:block; max-height:60vh; object-fit:contain; background:#f3f1ee; }
+  .modal .body { padding:18px 20px 20px; }
+  .modal h2 { font-size:17px; margin:0 0 6px; }
+  .modal .date { color:var(--sub); font-size:13px; margin-bottom:12px; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:8px; }
+  .chip { font-size:11.5px; padding:3px 8px; border-radius:999px; background:#eef2f8; }
+  .chip.cat { background:var(--accent); color:#fff; }
+  .modal p { white-space:pre-wrap; font-size:14px; line-height:1.6; }
+  .modal a.link { display:inline-block; margin-top:6px; font-size:14px; color:#4a6fa5; }
+  .close { position:absolute; top:8px; right:10px; border:0; background:rgba(255,255,255,.85); border-radius:999px; width:30px; height:30px; cursor:pointer; font-size:16px; }
+  @media (max-width:720px) {
+    .grid { display:none; }
+    .list { display:block; }
+    .row { display:flex; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px; margin-bottom:8px; cursor:pointer; }
+    .row img { width:64px; height:64px; object-fit:cover; border-radius:6px; flex:none; }
+    .row .t { font-size:14px; font-weight:600; }
+    .row .d { font-size:12px; color:var(--sub); margin-top:2px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🤍 JEONGHAN 활동 아카이브</h1>
+  <div class="updated" id="updated"></div>
+</header>
+<div class="bar">
+  <div class="nav">
+    <button id="prev" aria-label="이전 달">‹</button>
+    <div class="month" id="month"></div>
+    <button id="next" aria-label="다음 달">›</button>
+  </div>
+  <div class="tabs" id="tabs"></div>
+</div>
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="list" id="list"></div>
+</main>
+<dialog id="dlg"><div class="modal" id="modal"></div></dialog>
+
+<script>
+const CATEGORIES = ["위버스","무대","TV방송","자체 콘텐츠","유튜브 프로그램","매거진","앨범","브랜드","SNS","기타 스케줄"];
+let items = [], cat = "전체", cur = new Date();
+cur = new Date(cur.getFullYear(), cur.getMonth(), 1);
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const shortTitle = (t) => t.split("|").pop().trim() || t;
+
+function visible() { return cat === "전체" ? items : items.filter((i) => i.category.includes(cat)); }
+function onDay(key) { return visible().filter((i) => key >= i.start && key <= (i.end || i.start)); }
+
+function renderTabs() {
+  const used = new Set(items.flatMap((i) => i.category));
+  const list = ["전체", ...CATEGORIES.filter((c) => used.has(c))];
+  $("tabs").innerHTML = list.map((c) => `<button class="${c===cat?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach((b) => b.onclick = () => { cat = b.dataset.c; render(); });
+}
+
+function render() {
+  renderTabs();
+  const y = cur.getFullYear(), m = cur.getMonth();
+  $("month").textContent = `${y}. ${String(m+1).padStart(2,"0")}`;
+  const first = new Date(y, m, 1), start = new Date(y, m, 1 - first.getDay());
+  const today = ymd(new Date());
+  let html = ["일","월","화","수","목","금","토"].map((d) => `<div class="dow">${d}</div>`).join("");
+  const cells = Math.ceil((first.getDay() + new Date(y, m + 1, 0).getDate()) / 7) * 7;
+  for (let i = 0; i < cells; i++) {
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+    const key = ymd(d);
+    const evs = onDay(key).map((e) => `<button class="ev" data-id="${e.id}">${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy">` : ""}<span>${esc(shortTitle(e.title))}</span></button>`).join("");
+    html += `<div class="day${d.getMonth()!==m?" out":""}${key===today?" today":""}"><div class="n">${d.getDate()}</div>${evs}</div>`;
+  }
+  $("grid").innerHTML = html;
+
+  const prefix = `${y}-${String(m+1).padStart(2,"0")}`;
+  const monthItems = visible().filter((i) => i.start.startsWith(prefix) || (i.end && i.start < prefix && i.end >= prefix));
+  $("list").innerHTML = monthItems.length ? monthItems.map((e) => `<div class="row" data-id="${e.id}">${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy">` : ""}<div><div class="t">${esc(shortTitle(e.title))}</div><div class="d">${esc(e.start)}${e.end ? " ~ " + esc(e.end) : ""} · ${esc(e.category.join(", "))}</div></div></div>`).join("") : `<div class="empty">이 달의 기록이 없어요</div>`;
+
+  document.querySelectorAll("[data-id]").forEach((el) => el.onclick = () => open(el.dataset.id));
+}
+
+function open(id) {
+  const e = items.find((i) => i.id === id);
+  if (!e) return;
+  const chips = (arr, cls) => arr.map((x) => `<span class="chip ${cls}">${esc(x)}</span>`).join("");
+  const safeUrl = e.url && /^https?:\/\//.test(e.url) ? e.url : null;
+  $("modal").innerHTML = `
+    <button class="close" onclick="document.getElementById('dlg').close()" aria-label="닫기">✕</button>
+    ${e.image ? `<img src="${esc(e.image)}" alt="">` : ""}
+    <div class="body">
+      <h2>${esc(e.title)}</h2>
+      <div class="date">${esc(e.start)}${e.end ? " ~ " + esc(e.end) : ""}</div>
+      <div class="chips">${chips(e.category, "cat")}${chips(e.detail, "")}${chips(e.channel, "")}</div>
+      ${e.memo ? `<p>${esc(e.memo)}</p>` : ""}
+      ${safeUrl ? `<a class="link" href="${esc(safeUrl)}" target="_blank" rel="noopener">원문 보기 →</a>` : ""}
+    </div>`;
+  $("dlg").showModal();
+}
+$("dlg").addEventListener("click", (ev) => { if (ev.target.id === "dlg") $("dlg").close(); });
+$("prev").onclick = () => { cur = new Date(cur.getFullYear(), cur.getMonth() - 1, 1); render(); };
+$("next").onclick = () => { cur = new Date(cur.getFullYear(), cur.getMonth() + 1, 1); render(); };
+
+fetch("data/activities.json", { cache: "no-store" }).then((r) => r.json()).then((data) => {
+  items = data.items || [];
+  $("updated").textContent = "마지막 업데이트 " + new Date(data.updated).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
+  if (items.length && !items.some((i) => i.start.startsWith(ymd(cur).slice(0, 7)))) {
+    const last = items[items.length - 1].start;
+    cur = new Date(+last.slice(0, 4), +last.slice(5, 7) - 1, 1);
+  }
+  render();
+}).catch(() => { $("grid").innerHTML = `<div class="empty" style="grid-column:1/-1">아직 데이터가 없어요. Actions에서 첫 동기화를 실행해 주세요.</div>`; });
+</script>
+</body>
+</html>
