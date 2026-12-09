@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:52:10.825Z",
+  "updated": "2026-12-09T00:21:51.920Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -2339,7 +2339,6 @@
       "end": null,
       "category": [
         "무대",
-        "기타 스케줄",
         "앨범"
       ],
       "detail": [
@@ -2612,7 +2611,6 @@
       "end": null,
       "category": [
         "무대",
-        "기타 스케줄",
         "앨범"
       ],
       "detail": [
@@ -2632,7 +2630,6 @@
       "end": null,
       "category": [
         "무대",
-        "기타 스케줄",
         "앨범"
       ],
       "detail": [
@@ -3551,6 +3548,23 @@
       "image": "images/42fa03eadd4880989b18d37c36ee69a3.jpg"
     },
     {
+      "id": "430a03eadd4880c09538cf40710e343f",
+      "title": "2026.11.20 | Madamme FIGARO Japon",
+      "start": "2026-11-20",
+      "end": null,
+      "category": [
+        "매거진"
+      ],
+      "detail": [
+        "기사 릴리즈",
+        "화보"
+      ],
+      "channel": [],
+      "url": "https://madamefigaro.jp/culture/261204-homme-jeonghan-joshua/",
+      "memo": "",
+      "image": "images/430a03eadd4880c09538cf40710e343f.png"
+    },
+    {
       "id": "42ea03eadd4880709707f29931c4ff87",
       "title": "2026.11.21-11.22 | JOURNEY INTO [DREAMING] - JAPAN in Belluna Dome",
       "start": "2026-11-20",
@@ -3735,7 +3749,7 @@
       ],
       "url": "https://youtu.be/g5fX6x4lex0?si=sr7MldP2ppd-CY2K",
       "memo": "",
-      "image": null
+      "image": "images/42fa03eadd488087acfbce67f5399462.png"
     },
     {
       "id": "42fa03eadd488042b602fa9fb3325671",
@@ -4087,6 +4101,80 @@
       "url": "https://www.youtube.com/live/ZIsq7GYfRkk?si=8aSmRMnXDUw_pwS0",
       "memo": "",
       "image": "images/42fa03eadd4880c5b159e4f743acc2a8.png"
+    },
+    {
+      "id": "430a03eadd4880c996cef94b75d75161",
+      "title": "2026.12.08 | BANILACO Behind Film",
+      "start": "2026-12-08",
+      "end": null,
+      "category": [
+        "브랜드"
+      ],
+      "detail": [
+        "BANILACO",
+        "Behind Cut"
+      ],
+      "channel": [
+        "Instagram",
+        "X (TWITTER)"
+      ],
+      "url": "https://x.com/banilaco_kr/status/2130225887891406955?a=_hiiZSQQESJ2Pg6EbCU&s=20",
+      "memo": "",
+      "image": "images/430a03eadd4880c996cef94b75d75161.jpg"
+    },
+    {
+      "id": "430a03eadd4880e8a7d5cb861a202a59",
+      "title": "2026.12.08 | 위버스",
+      "start": "2026-12-08",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트",
+        "댓글"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/3-244729563?hl=ko",
+      "memo": "",
+      "image": "images/430a03eadd4880e8a7d5cb861a202a59.jpg"
+    },
+    {
+      "id": "430a03eadd488028b0fedc7501fdaf2a",
+      "title": "2026.12.08 | 인스타그램",
+      "start": "2026-12-08",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "Feed",
+        "Selfie"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/p/DgrfKjNE-8P/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/430a03eadd488028b0fedc7501fdaf2a.jpg"
+    },
+    {
+      "id": "430a03eadd48801ca512c3b115e23eba",
+      "title": "2026.12.08 | Mezamashi TV",
+      "start": "2026-12-08",
+      "end": null,
+      "category": [
+        "TV방송"
+      ],
+      "detail": [
+        "해외"
+      ],
+      "channel": [],
+      "url": "https://x.com/S2_cherryangel/status/2130102743671173472?a=mcZLw65ieSdNytIppEQ&s=20",
+      "memo": "",
+      "image": "images/430a03eadd48801ca512c3b115e23eba.jpg"
     }
   ]
 }
