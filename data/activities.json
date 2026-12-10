@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:51:56.068Z",
+  "updated": "2026-12-10T01:07:55.050Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4175,6 +4175,23 @@
       "url": "https://x.com/S2_cherryangel/status/2130102743671173472?a=mcZLw65ieSdNytIppEQ&s=20",
       "memo": "",
       "image": "images/430a03eadd48801ca512c3b115e23eba.jpg"
+    },
+    {
+      "id": "431a03eadd4880cb8ebce306833d4183",
+      "title": "2026.12.09 | FNS 가요제",
+      "start": "2026-12-09",
+      "end": null,
+      "category": [
+        "TV방송"
+      ],
+      "detail": [
+        "해외",
+        "음악 방송"
+      ],
+      "channel": [],
+      "url": "https://x.com/S2_cherryangel/status/2130647673313402938?a=AgrTEnSFL37hUwDR8YQ&s=20",
+      "memo": "",
+      "image": "images/431a03eadd4880cb8ebce306833d4183.jpg"
     }
   ]
 }
