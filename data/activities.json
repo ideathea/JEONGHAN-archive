@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:03:49.004Z",
+  "updated": "2026-12-11T01:18:54.300Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4192,6 +4192,42 @@
       "url": "https://x.com/S2_cherryangel/status/2130647673313402938?a=AgrTEnSFL37hUwDR8YQ&s=20",
       "memo": "",
       "image": "images/431a03eadd4880cb8ebce306833d4183.jpg"
+    },
+    {
+      "id": "432a03eadd48800b9749e1264b0341cf",
+      "title": "2026.12.10 | <정답 없는 여행> EP.4",
+      "start": "2026-12-10",
+      "end": null,
+      "category": [
+        "자체 콘텐츠"
+      ],
+      "detail": [
+        "정답 없는 여행"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/media/4-244227804?hl=ko",
+      "memo": "",
+      "image": "images/432a03eadd48800b9749e1264b0341cf.png"
+    },
+    {
+      "id": "432a03eadd48803188edca4c1deb8b8e",
+      "title": "2026.12.10 | 출국",
+      "start": "2026-12-10",
+      "end": null,
+      "category": [
+        "기타 스케줄"
+      ],
+      "detail": [
+        "공항"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://youtu.be/hL_Q0Q2Of6g?si=K6fX5GLFUSS57j2i",
+      "memo": "[DREAMING] 마카오 콘서트 출국",
+      "image": "images/432a03eadd48803188edca4c1deb8b8e.jpg"
     }
   ]
 }
