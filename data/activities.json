@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:38:12.142Z",
+  "updated": "2026-12-11T17:41:24.048Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -2970,21 +2970,60 @@
     },
     {
       "id": "42ea03eadd48805188b0d11e10016443",
-      "title": "2026.10.30-11.01 | JOURNEY INTO [DREAMING] - INCHEON",
+      "title": "2026.10.30 | JOURNEY INTO [DREAMING] - INCHEON Day 1",
       "start": "2026-10-30",
-      "end": "2026-11-01",
+      "end": null,
       "category": [
         "무대"
       ],
       "detail": [
-        "콘서트"
+        "콘서트",
+        "국내"
       ],
       "channel": [
         "OFFLINE"
       ],
-      "url": "https://youtu.be/ttCHjgJRAWY?si=aAgVESCQxqJI05SY",
+      "url": "https://x.com/pledis_17/status/2116161877244002533?a=OsDZqzNwmwjf42epNs8&s=20",
       "memo": "",
       "image": "images/42ea03eadd48805188b0d11e10016443.jpg"
+    },
+    {
+      "id": "433a03eadd4880aa9969d8340c2b6d58",
+      "title": "2026.10.31 | JOURNEY INTO [DREAMING] - INCHEON Day 2",
+      "start": "2026-10-31",
+      "end": null,
+      "category": [
+        "무대"
+      ],
+      "detail": [
+        "콘서트",
+        "국내"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://x.com/pledis_17/status/2116515726496498111?a=fiBKrmsI91AtdXaifJQ&s=20",
+      "memo": "",
+      "image": "images/433a03eadd4880aa9969d8340c2b6d58.jpg"
+    },
+    {
+      "id": "433a03eadd48805494b2e1cee92c60d9",
+      "title": "2026.11.01 | JOURNEY INTO [DREAMING] - INCHEON Day 3",
+      "start": "2026-11-01",
+      "end": null,
+      "category": [
+        "무대"
+      ],
+      "detail": [
+        "콘서트",
+        "국내"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://x.com/pledis_17/status/2116870974134202870?a=XzGdCCbrD0DqdgWAAEc&s=20",
+      "memo": "",
+      "image": "images/433a03eadd48805494b2e1cee92c60d9.jpg"
     },
     {
       "id": "42da03eadd488080b977da2ca4cd5ee4",
@@ -3565,25 +3604,6 @@
       "image": "images/430a03eadd4880c09538cf40710e343f.png"
     },
     {
-      "id": "42ea03eadd4880709707f29931c4ff87",
-      "title": "2026.11.21-11.22 | JOURNEY INTO [DREAMING] - JAPAN in Belluna Dome",
-      "start": "2026-11-20",
-      "end": "2026-11-22",
-      "category": [
-        "무대"
-      ],
-      "detail": [
-        "콘서트",
-        "해외"
-      ],
-      "channel": [
-        "OFFLINE"
-      ],
-      "url": "https://x.com/pledis_17jp/status/2124118127617425437?a=yps8eHfonnN-1Loezvk&s=20",
-      "memo": "",
-      "image": "images/42ea03eadd4880709707f29931c4ff87.jpg"
-    },
-    {
       "id": "42ea03eadd4880888b96e4ed38e546b9",
       "title": "2026.11.20 | ‘DREAMSCAPE’ Dance Practice & Promotions BTS ",
       "start": "2026-11-20",
@@ -3639,6 +3659,44 @@
       "url": "https://weverse.io/seventeen/artist/3-244033298?hl=ko",
       "memo": "",
       "image": "images/42da03eadd48800d81aaf722c8cba3b9.jpg"
+    },
+    {
+      "id": "42ea03eadd4880709707f29931c4ff87",
+      "title": "2026.11.21 | JOURNEY INTO [DREAMING] - JAPAN in Belluna Dome",
+      "start": "2026-11-21",
+      "end": null,
+      "category": [
+        "무대"
+      ],
+      "detail": [
+        "콘서트",
+        "해외"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://x.com/pledis_17jp/status/2124118127617425437?a=L1aH3Al1bou_0T24k_0&s=20",
+      "memo": "",
+      "image": "images/42ea03eadd4880709707f29931c4ff87.jpg"
+    },
+    {
+      "id": "433a03eadd4880bfbc5fd1b393b06345",
+      "title": "2026.11.22 | JOURNEY INTO [DREAMING] - JAPAN in Belluna Dome",
+      "start": "2026-11-22",
+      "end": null,
+      "category": [
+        "무대"
+      ],
+      "detail": [
+        "콘서트",
+        "해외"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://x.com/pledis_17jp/status/2124484338238869595?a=0U2qaGucmY7t-8l_m5s&s=20",
+      "memo": "",
+      "image": "images/433a03eadd4880bfbc5fd1b393b06345.jpg"
     },
     {
       "id": "42ea03eadd4880df9916dce38ff5aa9b",
@@ -4228,6 +4286,25 @@
       "url": "https://youtu.be/hL_Q0Q2Of6g?si=K6fX5GLFUSS57j2i",
       "memo": "[DREAMING] 마카오 콘서트 출국",
       "image": "images/432a03eadd48803188edca4c1deb8b8e.jpg"
+    },
+    {
+      "id": "433a03eadd48800481aefa9e5f2e208f",
+      "title": "2026.12.11 | JOURNEY INTO [DREAMING] - MACAU Day 1 ",
+      "start": "2026-12-11",
+      "end": null,
+      "category": [
+        "무대"
+      ],
+      "detail": [
+        "콘서트",
+        "해외"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": "https://x.com/pledis_17/status/2131413409413644392?a=6PbFNCpJTH_YYqluEXQ&s=20",
+      "memo": "",
+      "image": "images/433a03eadd48800481aefa9e5f2e208f.jpg"
     }
   ]
 }
