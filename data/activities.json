@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:59:24.237Z",
+  "updated": "2026-12-14T07:08:46.293Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4324,6 +4324,40 @@
       "url": "https://x.com/pledis_17/status/2131767650065994087?a=0iYsO2iEJHOiwRuo7io&s=20",
       "memo": "",
       "image": "images/434a03eadd48804e8f12d47b5d5fbbfc.jpg"
+    },
+    {
+      "id": "435a03eadd4880cc884bd96447c1b14a",
+      "title": "2026.12.13 | 입국",
+      "start": "2026-12-13",
+      "end": null,
+      "category": [
+        "기타 스케줄"
+      ],
+      "detail": [
+        "공항"
+      ],
+      "channel": [
+        "OFFLINE"
+      ],
+      "url": null,
+      "memo": "",
+      "image": "images/435a03eadd4880cc884bd96447c1b14a.jpg"
+    },
+    {
+      "id": "435a03eadd488076b1afcf9d24404da6",
+      "title": "2026.12.14 | <Afterglow> 음원 발매",
+      "start": "2026-12-14",
+      "end": null,
+      "category": [
+        "앨범"
+      ],
+      "detail": [],
+      "channel": [
+        "WEBSITE"
+      ],
+      "url": "https://www.melon.com/song/detail.htm?songId=604100485&subType=&ref=twitter&snsGate=Y",
+      "memo": "",
+      "image": "images/435a03eadd488076b1afcf9d24404da6.jpg"
     }
   ]
 }
