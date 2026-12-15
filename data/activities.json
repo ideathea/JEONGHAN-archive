@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:08:46.293Z",
+  "updated": "2026-12-15T00:39:56.348Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4344,8 +4344,64 @@
       "image": "images/435a03eadd4880cc884bd96447c1b14a.jpg"
     },
     {
+      "id": "437a03eadd488053b0aefc278e902ba7",
+      "title": "2026.12.14 | K Style 인터뷰 ",
+      "start": "2026-12-14",
+      "end": null,
+      "category": [
+        "매거진"
+      ],
+      "detail": [
+        "해외",
+        "기사 릴리즈"
+      ],
+      "channel": [
+        "WEBSITE"
+      ],
+      "url": "kstyle.com/article.ksn?articleNo=2287563",
+      "memo": "",
+      "image": "images/437a03eadd488053b0aefc278e902ba7.png"
+    },
+    {
+      "id": "436a03eadd4880099c06ca734b2f8323",
+      "title": "2026.12.14 | ‘Afterglow’ MV Photo Sketch",
+      "start": "2026-12-14",
+      "end": null,
+      "category": [
+        "앨범"
+      ],
+      "detail": [
+        "Behind Cut"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/media/4-244680627?hl=ko",
+      "memo": "",
+      "image": "images/436a03eadd4880099c06ca734b2f8323.jpg"
+    },
+    {
+      "id": "436a03eadd4880d1a04be6f51c029533",
+      "title": "2026.12.14 | 샤오홍슈",
+      "start": "2026-12-14",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS",
+        "Challenge"
+      ],
+      "channel": [
+        "Xiaohongshu"
+      ],
+      "url": "http://xhslink.com/o/8lOZK2bUcdx",
+      "memo": "",
+      "image": "images/436a03eadd4880d1a04be6f51c029533.jpg"
+    },
+    {
       "id": "435a03eadd488076b1afcf9d24404da6",
-      "title": "2026.12.14 | <Afterglow> 음원 발매",
+      "title": "2026.12.14 | <Afterglow> 발매",
       "start": "2026-12-14",
       "end": null,
       "category": [
@@ -4355,9 +4411,26 @@
       "channel": [
         "WEBSITE"
       ],
-      "url": "https://www.melon.com/song/detail.htm?songId=604100485&subType=&ref=twitter&snsGate=Y",
+      "url": "https://youtu.be/DDuNMxDZ0l4?si=hFePgK-ZCa4m5LcP",
       "memo": "",
       "image": "images/435a03eadd488076b1afcf9d24404da6.jpg"
+    },
+    {
+      "id": "437a03eadd48804daf59e345e58fd564",
+      "title": "2026.12.15 | 일본 방송",
+      "start": "2026-12-15",
+      "end": null,
+      "category": [
+        "TV방송"
+      ],
+      "detail": [
+        "해외",
+        "Behind Cut"
+      ],
+      "channel": [],
+      "url": null,
+      "memo": "Mezamashi TV & THE TIME & Good Morning Asahi & ZIP! - MV BTS 공개",
+      "image": "images/437a03eadd48804daf59e345e58fd564.png"
     }
   ]
 }
