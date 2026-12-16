@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:26:08.786Z",
+  "updated": "2026-12-16T08:08:05.564Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -2289,7 +2289,9 @@
         "SW19",
         "REELS"
       ],
-      "channel": [],
+      "channel": [
+        "Instagram"
+      ],
       "url": "https://www.instagram.com/reel/Def0iLFhOhK/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
       "memo": "",
       "image": "images/42fa03eadd488038b43ad3599ee4b492.jpg"
@@ -3598,7 +3600,9 @@
         "기사 릴리즈",
         "화보"
       ],
-      "channel": [],
+      "channel": [
+        "WEBSITE"
+      ],
       "url": "https://madamefigaro.jp/culture/261204-homme-jeonghan-joshua/",
       "memo": "",
       "image": "images/430a03eadd4880c09538cf40710e343f.png"
@@ -4229,7 +4233,9 @@
       "detail": [
         "해외"
       ],
-      "channel": [],
+      "channel": [
+        "TV"
+      ],
       "url": "https://x.com/S2_cherryangel/status/2130102743671173472?a=mcZLw65ieSdNytIppEQ&s=20",
       "memo": "",
       "image": "images/430a03eadd48801ca512c3b115e23eba.jpg"
@@ -4246,7 +4252,9 @@
         "해외",
         "음악 방송"
       ],
-      "channel": [],
+      "channel": [
+        "TV"
+      ],
       "url": "https://x.com/S2_cherryangel/status/2130647673313402938?a=AgrTEnSFL37hUwDR8YQ&s=20",
       "memo": "",
       "image": "images/431a03eadd4880cb8ebce306833d4183.jpg"
@@ -4416,6 +4424,61 @@
       "image": "images/435a03eadd488076b1afcf9d24404da6.jpg"
     },
     {
+      "id": "437a03eadd4880ad8356c692d0557df4",
+      "title": "2026.12.15 | 피드 DREAMAWAY 🎣",
+      "start": "2026-12-15",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "Feed",
+        "Behind Cut"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/p/Dg-CIwgkWzg/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/437a03eadd4880ad8356c692d0557df4.jpg"
+    },
+    {
+      "id": "437a03eadd4880c9a76beb212e5e1ab3",
+      "title": "2026.12.15 | Tiktok",
+      "start": "2026-12-15",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS"
+      ],
+      "channel": [
+        "ETC."
+      ],
+      "url": "https://www.tiktok.com/@ryosuke_yamada_storm/video/7719469250007649543?is_from_webapp=1&sender_device=pc",
+      "memo": "",
+      "image": "images/437a03eadd4880c9a76beb212e5e1ab3.jpg"
+    },
+    {
+      "id": "437a03eadd4880fcb808c27af74d350c",
+      "title": "2026.12.15 | [하니랑 슈아랑] EP.3",
+      "start": "2026-12-15",
+      "end": null,
+      "category": [
+        "자체 콘텐츠"
+      ],
+      "detail": [
+        "하니랑슈아랑"
+      ],
+      "channel": [
+        "YOUTUBE"
+      ],
+      "url": "https://youtu.be/x8uzzrxnb70?si=eC3cGMz5y_iJfba8",
+      "memo": "",
+      "image": "images/437a03eadd4880fcb808c27af74d350c.jpg"
+    },
+    {
       "id": "437a03eadd48804daf59e345e58fd564",
       "title": "2026.12.15 | 일본 방송",
       "start": "2026-12-15",
@@ -4427,7 +4490,9 @@
         "해외",
         "Behind Cut"
       ],
-      "channel": [],
+      "channel": [
+        "TV"
+      ],
       "url": null,
       "memo": "Mezamashi TV & THE TIME & Good Morning Asahi & ZIP! - MV BTS 공개",
       "image": "images/437a03eadd48804daf59e345e58fd564.png"
