@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:08:05.564Z",
+  "updated": "2026-12-16T23:30:13.587Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4496,6 +4496,44 @@
       "url": null,
       "memo": "Mezamashi TV & THE TIME & Good Morning Asahi & ZIP! - MV BTS 공개",
       "image": "images/437a03eadd48804daf59e345e58fd564.png"
+    },
+    {
+      "id": "438a03eadd48801eae57d4b8c5821cbf",
+      "title": "2026.12.16 | 릴스 kiss kiss shy shy",
+      "start": "2026-12-16",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS",
+        "Challenge"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/reel/DhAH_6DtZLD/",
+      "memo": "",
+      "image": "images/438a03eadd48801eae57d4b8c5821cbf.jpg"
+    },
+    {
+      "id": "438a03eadd4880f1b439d4723bd8f2ca",
+      "title": "2026.12.16 | <Afterglow> MV Behind",
+      "start": "2026-12-16",
+      "end": null,
+      "category": [
+        "앨범"
+      ],
+      "detail": [
+        "INSIDE SEVENTEEN",
+        "비하인드"
+      ],
+      "channel": [
+        "YOUTUBE"
+      ],
+      "url": "https://youtu.be/RrZL-aN10qg?si=vDKX0v3RorqbbNat",
+      "memo": "",
+      "image": "images/438a03eadd4880f1b439d4723bd8f2ca.jpg"
     }
   ]
 }
