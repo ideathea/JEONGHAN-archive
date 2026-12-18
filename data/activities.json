@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:25:33.986Z",
+  "updated": "2026-12-18T02:09:23.090Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4534,6 +4534,43 @@
       "url": "https://youtu.be/RrZL-aN10qg?si=vDKX0v3RorqbbNat",
       "memo": "",
       "image": "images/438a03eadd4880f1b439d4723bd8f2ca.jpg"
+    },
+    {
+      "id": "43aa03eadd48808796f1e16995f6bbcc",
+      "title": "2026.12.17 | 위버스",
+      "start": "2026-12-17",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트",
+        "댓글"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/4-244974456?hl=ko",
+      "memo": "",
+      "image": "images/43aa03eadd48808796f1e16995f6bbcc.jpg"
+    },
+    {
+      "id": "43aa03eadd48802996edefe95147b4d1",
+      "title": "2026.12.17 | <정답 없는 여행> EP.5",
+      "start": "2026-12-17",
+      "end": null,
+      "category": [
+        "자체 콘텐츠"
+      ],
+      "detail": [
+        "정답 없는 여행"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/media/2-182042555?hl=ko",
+      "memo": "",
+      "image": "images/43aa03eadd48802996edefe95147b4d1.png"
     }
   ]
 }
