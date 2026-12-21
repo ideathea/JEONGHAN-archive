@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:38:42.207Z",
+  "updated": "2026-12-21T23:44:48.880Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4609,6 +4609,44 @@
       "url": "https://weverse.io/seventeen/artist/4-245021250?hl=ko",
       "memo": "",
       "image": "images/43ba03eadd48804baee9f6f6d54c3fba.jpg"
+    },
+    {
+      "id": "43da03eadd48802d8530f7e094e925cf",
+      "title": "2026.12.20 | 위버스",
+      "start": "2026-12-20",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트",
+        "댓글"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/2-182192206?hl=ko",
+      "memo": "",
+      "image": "images/43da03eadd48802d8530f7e094e925cf.jpg"
+    },
+    {
+      "id": "43da03eadd4880f9b635fdd9a56d6786",
+      "title": "2026.12.21 | 위버스",
+      "start": "2026-12-21",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트",
+        "댓글"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/2-182202888?hl=ko",
+      "memo": "",
+      "image": "images/43da03eadd4880f9b635fdd9a56d6786.png"
     }
   ]
 }
