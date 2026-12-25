@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:06:22.561Z",
+  "updated": "2026-12-25T22:02:29.848Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4647,6 +4647,98 @@
       "url": "https://weverse.io/seventeen/artist/2-182202888?hl=ko",
       "memo": "",
       "image": "images/43da03eadd4880f9b635fdd9a56d6786.png"
+    },
+    {
+      "id": "441a03eadd48804980afe29bc6942c26",
+      "title": "2026.12.24 | <정답 없는 여행> EP.6",
+      "start": "2026-12-24",
+      "end": null,
+      "category": [
+        "자체 콘텐츠"
+      ],
+      "detail": [
+        "정답 없는 여행"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/media/4-245075921?hl=ko",
+      "memo": "",
+      "image": "images/441a03eadd48804980afe29bc6942c26.jpg"
+    },
+    {
+      "id": "441a03eadd48801fa6d8e14005815dd2",
+      "title": "2026.12.24 | Puma Teasing Video",
+      "start": "2026-12-24",
+      "end": null,
+      "category": [
+        "브랜드"
+      ],
+      "detail": [
+        "Puma",
+        "Feed"
+      ],
+      "channel": [
+        "Instagram",
+        "X (TWITTER)"
+      ],
+      "url": "https://www.instagram.com/reel/DhU1MOatFk3/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/441a03eadd48801fa6d8e14005815dd2.jpg"
+    },
+    {
+      "id": "441a03eadd48804ba70cfc8f9971e731",
+      "title": "2026.12.25 | <정답 없는 여행> Behind",
+      "start": "2026-12-25",
+      "end": null,
+      "category": [
+        "자체 콘텐츠"
+      ],
+      "detail": [
+        "정답 없는 여행"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/media/3-245083262?hl=ko",
+      "memo": "",
+      "image": "images/441a03eadd48804ba70cfc8f9971e731.jpg"
+    },
+    {
+      "id": "441a03eadd488089a445f10da2e15f5c",
+      "title": "2026.12.25 | 위버스",
+      "start": "2026-12-25",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/3-245187602?hl=ko",
+      "memo": "",
+      "image": "images/441a03eadd488089a445f10da2e15f5c.jpg"
+    },
+    {
+      "id": "441a03eadd4880609b0cfa00f1d03fd6",
+      "title": "2026.12.25 | 위버스 라이브",
+      "start": "2026-12-25",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "라이브"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/live/4-245207958?hl=ko",
+      "memo": "",
+      "image": "images/441a03eadd4880609b0cfa00f1d03fd6.jpg"
     }
   ]
 }
