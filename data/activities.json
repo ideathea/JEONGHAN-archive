@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:01:23.589Z",
+  "updated": "2026-12-27T21:31:32.584Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4739,6 +4739,24 @@
       "url": "https://weverse.io/seventeen/live/4-245207958?hl=ko",
       "memo": "",
       "image": "images/441a03eadd4880609b0cfa00f1d03fd6.jpg"
+    },
+    {
+      "id": "443a03eadd488001ba69dac6b1baaf75",
+      "title": "2026.12.27 | 위버스 라이브",
+      "start": "2026-12-27",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "라이브"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/live/2-182300399?hl=ko",
+      "memo": "",
+      "image": "images/443a03eadd488001ba69dac6b1baaf75.png"
     }
   ]
 }
