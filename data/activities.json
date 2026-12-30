@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:47:38.683Z",
+  "updated": "2026-12-30T15:36:44.052Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4649,6 +4649,24 @@
       "image": "images/43da03eadd4880f9b635fdd9a56d6786.png"
     },
     {
+      "id": "446a03eadd488066a10dee2a46b6d665",
+      "title": "2026.12.24 | 릴스🎄🎁",
+      "start": "2026-12-24",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/reel/DhU8IEetn5F/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/446a03eadd488066a10dee2a46b6d665.jpg"
+    },
+    {
       "id": "441a03eadd48804980afe29bc6942c26",
       "title": "2026.12.24 | <정답 없는 여행> EP.6",
       "start": "2026-12-24",
@@ -4685,6 +4703,24 @@
       "url": "https://www.instagram.com/reel/DhU1MOatFk3/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
       "memo": "",
       "image": "images/441a03eadd48801fa6d8e14005815dd2.jpg"
+    },
+    {
+      "id": "446a03eadd48808f9351dc69be7e5585",
+      "title": "2026.12.25 | 릴스 ☃️❄️",
+      "start": "2026-12-25",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/reel/DhX1hzctVyU/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/446a03eadd48808f9351dc69be7e5585.jpg"
     },
     {
       "id": "441a03eadd48804ba70cfc8f9971e731",
@@ -4757,6 +4793,62 @@
       "url": "https://weverse.io/seventeen/live/2-182300399?hl=ko",
       "memo": "",
       "image": "images/443a03eadd488001ba69dac6b1baaf75.png"
+    },
+    {
+      "id": "446a03eadd4880dba2b3c7e91a42c71f",
+      "title": "2026.12.29 | 릴스 me inside vs. me outside",
+      "start": "2026-12-29",
+      "end": null,
+      "category": [
+        "SNS"
+      ],
+      "detail": [
+        "REELS"
+      ],
+      "channel": [
+        "Instagram"
+      ],
+      "url": "https://www.instagram.com/reel/Dhh0DmBNR3Q/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/446a03eadd4880dba2b3c7e91a42c71f.jpg"
+    },
+    {
+      "id": "446a03eadd488023a519dfcb85de9183",
+      "title": "2026.12.29 | Puma Teasing Video 2",
+      "start": "2026-12-29",
+      "end": null,
+      "category": [
+        "브랜드"
+      ],
+      "detail": [
+        "Puma",
+        "REELS"
+      ],
+      "channel": [
+        "Instagram",
+        "X (TWITTER)"
+      ],
+      "url": "https://www.instagram.com/reel/Dhg2PMVtqd_/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "memo": "",
+      "image": "images/446a03eadd488023a519dfcb85de9183.jpg"
+    },
+    {
+      "id": "446a03eadd4880e1b03bd6540a8be093",
+      "title": "2026.12.30 | 위버스 라이브",
+      "start": "2026-12-30",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "라이브"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/live/4-245444531?hl=ko",
+      "memo": "",
+      "image": "images/446a03eadd4880e1b03bd6540a8be093.png"
     }
   ]
 }
