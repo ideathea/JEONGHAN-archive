@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:52:38.408Z",
+  "updated": "2026-12-31T15:39:32.033Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4849,6 +4849,24 @@
       "url": "https://weverse.io/seventeen/live/4-245444531?hl=ko",
       "memo": "",
       "image": "images/446a03eadd4880e1b03bd6540a8be093.png"
+    },
+    {
+      "id": "447a03eadd4880258e03edc68ef6df4d",
+      "title": "2026.12.31 | 위버스",
+      "start": "2026-12-31",
+      "end": null,
+      "category": [
+        "위버스"
+      ],
+      "detail": [
+        "포스트"
+      ],
+      "channel": [
+        "Weverse"
+      ],
+      "url": "https://weverse.io/seventeen/artist/3-245504580?hl=ko",
+      "memo": "",
+      "image": "images/447a03eadd4880258e03edc68ef6df4d.jpg"
     }
   ]
 }
