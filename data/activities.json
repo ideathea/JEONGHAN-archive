@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:46:17.134Z",
+  "updated": "2027-01-01T22:50:42.778Z",
   "items": [
     {
       "id": "42da03eadd4880d3b79acda986cd261f",
@@ -4867,6 +4867,26 @@
       "url": "https://weverse.io/seventeen/artist/3-245504580?hl=ko",
       "memo": "",
       "image": "images/447a03eadd4880258e03edc68ef6df4d.jpg"
+    },
+    {
+      "id": "448a03eadd488007b1d6f61a5379dacd",
+      "title": "2027.01.01 | Brand",
+      "start": "2027-01-01",
+      "end": null,
+      "category": [
+        "브랜드"
+      ],
+      "detail": [
+        "기사 릴리즈",
+        "Puma"
+      ],
+      "channel": [
+        "Instagram",
+        "X (TWITTER)"
+      ],
+      "url": "https://www.instagram.com/p/Dhorhqrtnnf/",
+      "memo": "",
+      "image": "images/448a03eadd488007b1d6f61a5379dacd.jpg"
     }
   ]
 }
